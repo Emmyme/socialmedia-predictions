@@ -24,5 +24,11 @@ Thumbs.db
 *.joblib
 !models/social_media_engagement_model.joblib
 
+# Data files
+*.csv
+*.json
+*.xlsx
+*.xls
+
 # Logs
 *.log
